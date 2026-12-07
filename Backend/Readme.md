@@ -5,7 +5,7 @@ A command-line Student Management System built with **Node.js**. It allows users
 ## Demo
 
 [Watch the application screen recording]
-(https://drive.google.com/file/d/1GCjcD6PQVc5AFSbzwsPhvNNGoApxZwMw/view?usp=drivesdk)
+https://drive.google.com/file/d/1zAuRu1WyJLM1kRAFxFDpM98RgxmZuCCw/view?usp=drivesdk
 
 ## Features
 
