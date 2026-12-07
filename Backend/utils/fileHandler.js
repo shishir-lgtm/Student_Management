@@ -1,23 +1,26 @@
-const fs = require("fs/promises");
-const path = require("path");
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const filePath = path.join(__dirname, "../data/students.json");
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const filePath = path.join(__dirname, "../data/employees.json");
 
-// Read student records
-const readStudents = async () => {
+// Read employee records
+const readEmployees = async () => {
   try {
     const data = await fs.readFile(filePath, "utf-8");
 
     const students = JSON.parse(data);
 
     if (!Array.isArray(students)) {
-      throw new Error("Invalid data: Expected an array of students");
+      throw new Error("Invalid data: Expected an array of employees");
     }
 
     return students;
   } catch (error) {
     if (error.code === "ENOENT") {
-      await writeStudents([]);
+      await writeEmployees([]);
       return [];
     }
 
@@ -25,12 +28,12 @@ const readStudents = async () => {
   }
 };
 
-// Write student records
-const writeStudents = async (students) => {
-  await fs.writeFile(filePath, JSON.stringify(students, null, 2), "utf-8");
+// Write employee records
+const writeEmployees = async (employees) => {
+  await fs.writeFile(filePath, JSON.stringify(employees, null, 2), "utf-8");
 };
 
-module.exports = {
-  readStudents,
-  writeStudents,
-};
+
+
+export { readEmployees, writeEmployees };
+  

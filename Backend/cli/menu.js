@@ -1,5 +1,5 @@
-const readline = require("readline/promises");
-const { stdin: input, stdout: output } = require("process");
+import readline from "node:readline/promises";
+import { stdin as input, stdout as output } from "node:process";
 
 const {
   addStudent,
@@ -7,7 +7,7 @@ const {
   getStudentById,
   updateStudent,
   deleteStudent,
-} = require("../operations/studentOperations");
+} from "../operations/studentOperations.js";
 
 const rl = readline.createInterface({ input, output });
 
@@ -176,4 +176,4 @@ const startMenu = async () => {
   }
 };
 
-module.exports = startMenu;
+export default startMenu;

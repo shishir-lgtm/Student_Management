@@ -21,7 +21,7 @@ A command-line Student Management System built with **Node.js**. It allows users
 ## Technologies
 
 - Node.js
-- JavaScript (CommonJS modules: `require` and `module.exports`)
+- JavaScript (ES modules: `import` and `export`)
 - Node.js built-in modules: `fs/promises`, `path`, and `readline/promises`
 - JSON for file-based data storage
 

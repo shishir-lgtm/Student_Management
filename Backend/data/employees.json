@@ -1,0 +1,156 @@
+[
+  {
+    "id": 101,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "age": 28,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Software Engineer",
+    "salary": 65000,
+    "joiningDate": "2023-04-15"
+  },
+  {
+    "id": 102,
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "age": 26,
+    "gender": "Female",
+    "department": "Human Resources",
+    "designation": "HR Executive",
+    "salary": 45000,
+    "joiningDate": "2022-08-10"
+  },
+  {
+    "id": 103,
+    "name": "Rahul Mehta",
+    "email": "rahul.mehta@example.com",
+    "age": 32,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Senior Software Engineer",
+    "salary": 95000,
+    "joiningDate": "2021-02-20"
+  },
+  {
+    "id": 104,
+    "name": "Sneha Gupta",
+    "email": "sneha.gupta@example.com",
+    "age": 29,
+    "gender": "Female",
+    "department": "Marketing",
+    "designation": "Marketing Manager",
+    "salary": 75000,
+    "joiningDate": "2020-11-05"
+  },
+  {
+    "id": 105,
+    "name": "Vikram Singh",
+    "email": "vikram.singh@example.com",
+    "age": 31,
+    "gender": "Male",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "salary": 60000,
+    "joiningDate": "2022-01-12"
+  },
+  {
+    "id": 106,
+    "name": "Ananya Kapoor",
+    "email": "ananya.kapoor@example.com",
+    "age": 27,
+    "gender": "Female",
+    "department": "Engineering",
+    "designation": "Frontend Developer",
+    "salary": 70000,
+    "joiningDate": "2023-07-01"
+  },
+  {
+    "id": 107,
+    "name": "Rohan Malhotra",
+    "email": "rohan.malhotra@example.com",
+    "age": 30,
+    "gender": "Male",
+    "department": "Sales",
+    "designation": "Sales Executive",
+    "salary": 50000,
+    "joiningDate": "2021-09-18"
+  },
+  {
+    "id": 108,
+    "name": "Neha Mishra",
+    "email": "neha.mishra@example.com",
+    "age": 25,
+    "gender": "Female",
+    "department": "Marketing",
+    "designation": "Content Strategist",
+    "salary": 48000,
+    "joiningDate": "2024-01-08"
+  },
+  {
+    "id": 109,
+    "name": "Karan Patel",
+    "email": "karan.patel@example.com",
+    "age": 34,
+    "gender": "Male",
+    "department": "Finance",
+    "designation": "Finance Manager",
+    "salary": 100000,
+    "joiningDate": "2019-06-25"
+  },
+  {
+    "id": 110,
+    "name": "Isha Agarwal",
+    "email": "isha.agarwal@example.com",
+    "age": 28,
+    "gender": "Female",
+    "department": "Human Resources",
+    "designation": "HR Manager",
+    "salary": 80000,
+    "joiningDate": "2020-03-16"
+  },
+  {
+    "id": 111,
+    "name": "Nikhi Singh",
+    "email": "nikhil.sinh@effrxample.com",
+    "age": 28,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "salary": 75000,
+    "joiningDate": "2024-01-15"
+  },
+  {
+    "id": 112,
+    "name": "Nikhil Singh",
+    "email": "nikhil.singh@example.com",
+    "age": 28,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "salary": 75000,
+    "joiningDate": "2024-01-15"
+  },
+  {
+    "id": 114,
+    "name": "Nikhi Singh",
+    "email": "nikhil.sinh@exampl.com",
+    "age": 28,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "salary": 75000,
+    "joiningDate": "2024-01-15"
+  },
+  {
+    "id": 115,
+    "name": "Nikhi Singh",
+    "email": "nikhil.sinh@effrxample.com",
+    "age": 28,
+    "gender": "Male",
+    "department": "Engineering",
+    "designation": "Backend Developer",
+    "salary": 75000,
+    "joiningDate": "2024-01-15"
+  }
+]
